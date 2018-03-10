@@ -1,4 +1,4 @@
-Welcome to the backup-resolve-postgresql wiki!
+Welcome to the davinci-resolve-postgresql-workflow-tools wiki!
 
 # Development roadmap
 ## Context
