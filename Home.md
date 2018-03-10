@@ -1,4 +1,4 @@
-Welcome to the davinci-resolve-postgresql-workflow-tools wiki!
+Welcome to the **DaVinci Resolve PostgreSQL Workflow Tools** wiki!
 
 # Development roadmap
 ## Context
