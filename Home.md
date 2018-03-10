@@ -4,7 +4,7 @@ Welcome to the backup-resolve-postgresql wiki!
 ## Context
 This project started because I had previously been running disk databases for Resolve and using `rsync` in a `crontab` to back that disk database up.
 
-Once I had more than one Studio dongle, I [realized that I should be taking advantage of PostgreSQL databases](http://liftgammagain.com/forum/index.php?threads/resolves-cache-files-stored-on-a-nas-via-smb3-are-trashed-whenever-a-project-is-saved.9573/#post-95136), but I needed some kind of solution for automatic backup.
+Once I had more than one DaVinci Resolve Studio dongle, I [realized that I should be taking advantage of PostgreSQL databases](http://liftgammagain.com/forum/index.php?threads/resolves-cache-files-stored-on-a-nas-via-smb3-are-trashed-whenever-a-project-is-saved.9573/#post-95136), but I needed some kind of solution for automatic backup.
 
 I quickly realized that backing up PostgreSQL databases was a wholly different task than merely backing up a few directories. Fortunately, I found [Jathavan Sriram's wonderful 2014 article that documented how to write some shell scripts](http://jathavansriram.github.io/2014/04/20/davinci-resolve-how-to-backup-optimize/) that could be used in my macOS `crontab`.
 
