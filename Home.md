@@ -14,7 +14,7 @@ I worked out how to do this and created these templates, but I had forgotten abo
 ## What's next?
 This is an awkward time for this project, because although I'd love to add some additional templates for `reindexdb` and `vacuumdb` and create one unified tool for macOS's `launchd`, I'm very likely switching soon to using a CentOS 7.3 PostgreSQL server for my Resolve workstations.
 
-At first, I thought I'd just use `cron` on this new CentOS server, but I'm probably going to try to first figure out how to port the launchd XML files to [`systemd` on CentOS](https://www.linux.com/learn/understanding-and-using-systemd).
+At first, I thought I'd just use `cron` on this new CentOS server, but I'm probably going to try to first figure out how to port the `launchd` XML files to [`systemd` on CentOS](https://www.linux.com/learn/understanding-and-using-systemd).
 ## To-do list
 ### CentOS 7.3
 1. Port this launchd XML file and shell script to CentOS's `systemd`
