@@ -17,7 +17,7 @@ This is an awkward time for this project, because although I'd love to add some 
 At first, I thought I'd just use `cron` on this new CentOS server, but I'm probably going to try to first figure out how to port the `launchd` XML files to [`systemd` on CentOS](https://www.linux.com/learn/understanding-and-using-systemd).
 ## To-do list
 ### CentOS 7.3
-1. Port this launchd XML file and shell script to CentOS's `systemd`
+1. Port the `launchd` XML file and shell script to CentOS's `systemd`
 2. Add another `systemd` service and shell script for `reindexdb` and `vacuumdb` commands
 3. Create a single "master" shell script to automate the creation and configuration of all `systemd` services and shell scripts for backing up _and_ optimizing the PostgreSQL databases
 ### macOS 10.12.6
