@@ -5,7 +5,7 @@ Welcome to the **DaVinci Resolve PostgreSQL Workflow Tools** wiki!
 ## To-do list
 
 ### CentOS
-1. Port to CentOS 7.4
+Port to CentOS 7
 
 ### macOS 10.13
-6. Port to macOS 10.13
+Port to macOS 10.13
