@@ -8,4 +8,4 @@ Welcome to the **DaVinci Resolve PostgreSQL Workflow Tools** wiki!
 Port to CentOS 7
 
 ### macOS 10.13
-Port to macOS 10.13
+Test on macOS 10.13 and modify if necessary
