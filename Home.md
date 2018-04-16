@@ -16,5 +16,5 @@ _April, 2018_
 
 _Fall, 2018_
 
-## Port the Linux meta systemd service to be a macOS `launchd` user agent
+## Port the Linux meta-`systemd` service to be a macOS `launchd` user agent
 _2019_
